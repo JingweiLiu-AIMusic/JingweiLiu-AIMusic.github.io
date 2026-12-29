@@ -1,10 +1,10 @@
-/* 00 — My Music */
-#tecomeko { margin: 40px 0 48px; }
-#artist-title {
+/* 00 — About Me */
+#tecomeko { margin: 26px 0 48px; }
+#about-title {
   display: flex;
   align-items: baseline;
   gap: 26px;
-  margin: 0 0 26px;
+  margin: 40px 0 26px;
   font-size: 32px;
 }
 .live-gallery {
@@ -104,7 +104,7 @@
   .artist:is(:hover, :focus-visible) .listen svg { transform: translate(2px,-2px); }
 }
 @media(max-width:1280px) {
-  #tecomeko { margin-inline: 24px; }
+  #about-title, #tecomeko { margin-inline: 24px; }
 }
 @media(max-width:1140px) {
   .artist { gap: 14px; }
@@ -118,8 +118,8 @@
   .vinyl { width: 82px; }
 }
 @media(max-width:760px) {
-  #tecomeko { margin: 28px 12px 36px; }
-  #artist-title { font-size: 27px; gap: 18px; margin: 0 0 20px 10px; }
+  #tecomeko { margin: 20px 12px 36px; }
+  #about-title { font-size: 27px; gap: 18px; margin: 28px 22px 20px; }
   .live-gallery { grid-template-columns: 1fr 1fr; gap: 8px; }
   .live-feature { grid-area: 1 / 1 / 2 / -1; }
   .live-feature, .stage-photo { border-radius: 10px; }

@@ -75,18 +75,19 @@ header{padding-left:0;padding-right:0;gap:24px}header nav{margin-left:auto;justi
 .collaboration-note{font-size:13px;line-height:1.7;color:var(--muted);margin:20px 0 0}
 @media(max-width:1000px){.symbolic-gallery img{height:auto;max-height:340px;width:100%}}
 </style>
-<link rel="stylesheet" href="profile.css?v=artist-qr">
+<link rel="stylesheet" href="profile.css?v=about-me">
 </head>
 <body>
 <header><a class="wordmark" href="#">Jingwei Liu<span> / Music AI</span></a><nav aria-label="Main navigation"><a href="https://music.163.com/#/user/home?id=631675857" target="_blank" rel="noopener">NetEase ↗</a><a class="nav-contact" href="mailto:jingweiliu.research@gmail.com">Get in touch ↗</a></nav></header>
 <main>
-<section class="cover-hero" aria-label="Jingwei Liu — introduction">
 <h1 class="visually-hidden">Hi, I’m Jingwei. I do AI Music Research. I love all the things about music!</h1>
-<img class="intro-cover" src="assets/intro-cover.png" alt="Jingwei playing guitar on stage. Education and career timeline: Fudan University, B.S. in Physics, September 2010–July 2014; Chinese Academy of Sciences, PhD in Signal Processing, September 2014–July 2019; Huawei, AI Music Research and Development, July 2019–June 2026." width="2668" height="862" fetchpriority="high">
-<div class="cover-actions"></div>
-</section>
-<section id="tecomeko" aria-labelledby="artist-title">
-  <h2 id="artist-title"><span class="work-number">00</span>My Music</h2>
+<section id="about" aria-labelledby="about-title">
+  <h2 id="about-title"><span class="work-number">00</span>About Me</h2>
+  <div class="cover-hero">
+    <img class="intro-cover" src="assets/intro-cover.png" alt="Jingwei playing guitar on stage. Education and career timeline: Fudan University, B.S. in Physics, September 2010–July 2014; Chinese Academy of Sciences, PhD in Signal Processing, September 2014–July 2019; Huawei, AI Music Research and Development, July 2019–June 2026." width="2668" height="862" fetchpriority="high">
+    <div class="cover-actions"></div>
+  </div>
+<section id="tecomeko" aria-label="Tecomeko on NetEase Cloud Music and live photos">
   <div class="live-gallery">
     <div class="live-feature">
       <a class="stage-photo" href="assets/live-drums.jpg" aria-label="Enlarge photo of the drummer on stage">
@@ -116,6 +117,7 @@ header{padding-left:0;padding-right:0;gap:24px}header nav{margin-left:auto;justi
     <button type="button" class="photo-next" aria-label="Next photo">›</button>
     <span class="photo-count" aria-live="polite"></span>
   </dialog>
+</section>
 </section>
 <script src="assets/live-gallery.js" defer></script>
 <section id="symbolic-generation" class="product-work" aria-labelledby="symbolic-generation-title">
