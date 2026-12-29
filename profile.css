@@ -60,7 +60,15 @@
   font: 500 clamp(40px, 3.8vw, 56px)/1.08 Georgia, "Times New Roman", serif;
   letter-spacing: -.04em;
 }
-.artist-roles { color: #eff5fb; font-size: 14px; line-height: 1.55; }
+.profile-qr {
+  flex: none;
+  display: block;
+  width: 111px;
+  height: auto;
+  border-radius: 9px;
+  background: white;
+  image-rendering: pixelated;
+}
 .listen {
   flex: none;
   gap: 16px;
@@ -98,14 +106,16 @@
 @media(max-width:1280px) {
   #tecomeko { margin-inline: 24px; }
 }
-@media(max-width:980px) {
-  .artist { gap: 14px; padding: 0 18px 18px; }
-  .live-feature::after { height: 54%; }
-  .artist-name { font-size: 36px; }
-  .artist-roles { font-size: 13px; }
-  .vinyl { width: 82px; }
+@media(max-width:1140px) {
+  .artist { gap: 14px; }
   .listen { padding: 12px; }
   .listen span { display: none; }
+}
+@media(max-width:980px) {
+  .artist { padding: 0 18px 18px; }
+  .live-feature::after { height: 54%; }
+  .artist-name { font-size: 36px; }
+  .vinyl { width: 82px; }
 }
 @media(max-width:760px) {
   #tecomeko { margin: 28px 12px 36px; }
@@ -127,22 +137,21 @@
     right: 5px;
     background-size: 12px;
   }
-  .live-feature { padding-bottom: 44px; }
-  .artist { gap: 12px; padding: 0 14px 16px; }
+  .live-feature { padding-bottom: 52px; }
+  .artist { gap: 10px; padding: 0 14px 14px; }
   .artist-name { font-size: 32px; margin: 3px 0; }
-  .artist-roles { font-size: 11px; }
   .vinyl { width: 64px; }
   .record-label { inset: 20%; box-shadow: 0 0 0 2px #e9dfca; }
   .platform { font-size: 11px; gap: 6px; }
   .platform svg { width: 16px; height: 16px; }
-  .listen { padding: 12px; }
+  .profile-qr { width: 74px; border-radius: 6px; }
+  .listen { padding: 0; background: transparent; color: white; }
+  .listen svg { width: 14px; height: 14px; }
 }
 @media(max-width:370px) {
-  .artist { gap: 8px; padding-inline: 10px; }
+  .artist { gap: 6px; padding-inline: 10px; }
   .artist-name { font-size: 28px; }
   .vinyl { width: 50px; }
-  .artist-roles { font-size: 10px; }
-  .listen { padding: 10px; }
 }
 
 /* Full-size photo viewer */
