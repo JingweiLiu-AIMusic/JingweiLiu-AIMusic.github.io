@@ -1,53 +1,45 @@
-/* 00 — Personal introduction and artist profile */
-.masthead, main { width: min(1240px, calc(100% - 80px)); }
-.masthead { height: 82px; }
-.masthead nav { align-items: center; white-space: nowrap; }
-#about { padding: 40px 0 24px; }
-#about .meco-heading { display: block; margin-bottom: 28px; }
-#about-title { margin: 0; }
-.profile-grid {
+/* 00 — NetEase Cloud Music */
+#tecomeko {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 3fr;
   align-items: center;
-  gap: clamp(28px, 4vw, 64px);
+  gap: 24px;
+  margin: 28px 0;
 }
-.introduction { display: flex; align-items: center; gap: clamp(22px, 2.4vw, 36px); }
-.stage-shot {
-  flex: 0 0 35%;
-  position: relative;
-  overflow: hidden;
-  aspect-ratio: 1;
-  border-radius: 50%;
+#artist-title {
+  display: flex;
+  gap: 26px;
+  align-items: baseline;
+  white-space: nowrap;
+  margin: 0;
+  font-size: 32px;
 }
-.stage-shot img { position: absolute; width: 540.08%; height: auto; max-width: none; left: -15.99%; top: -20.85%; }
-.introduction h1, .artist-name {
-  font: 500 clamp(34px, 3.45vw, 50px)/1.1 Georgia, "Times New Roman", serif;
-  letter-spacing: -.045em;
-}
-.introduction h1 { margin: 0 0 16px; color: #122c40; }
-.introduction p { margin: 0; max-width: 35ch; font-size: clamp(16px, 1.3vw, 18px); line-height: 1.65; color: #475651; }
-.introduction p span { display: inline-block; }
-.introduction strong { color: #183f61; font-weight: 650; }
 .artist {
   position: relative;
   isolation: isolate;
   display: flex;
+  justify-content: space-between;
   align-items: center;
+  gap: 20px;
   overflow: hidden;
-  padding: 32px clamp(24px, 2.75vw, 42px);
-  border-radius: 16px;
+  padding: 24px 32px 24px clamp(200px, 20vw, 274px);
+  border-radius: 14px;
   color: #fff;
-  background: radial-gradient(ellipse at 94% 108%, #608fa0, transparent 68%), linear-gradient(118deg, #0e2033, #21466a 85%);
+  background: radial-gradient(ellipse at 5% 108%, #56879b, transparent 66%), linear-gradient(105deg, #21486a, #0d2135);
 }
 .artist-copy { position: relative; display: flex; align-items: flex-start; flex-direction: column; }
 .platform, .listen { display: inline-flex; align-items: center; }
 .platform { gap: 9px; font-size: 13px; font-weight: 550; letter-spacing: .075em; }
-.artist-name { margin: 16px 0 6px; font-size: clamp(40px, 3.8vw, 56px); }
+.artist-name {
+  margin: 9px 0 6px;
+  font: 500 42px/1.1 Georgia, "Times New Roman", serif;
+  letter-spacing: -.04em;
+}
 .artist-roles { color: #e1ebf2; font-size: 14px; line-height: 1.55; }
-.artist-roles span { white-space: nowrap; }
+.artist-roles span::before { content: " · "; }
 .listen {
+  flex: none;
   gap: 16px;
-  margin-top: 25px;
   padding: 11px 18px;
   background: #fffdf6;
   color: #0b263c;
@@ -58,9 +50,9 @@
 }
 .vinyl {
   position: absolute;
-  width: 54%;
+  width: clamp(230px, 22vw, 300px);
   aspect-ratio: 1;
-  right: -15%;
+  left: -7.5%;
   top: 50%;
   transform: translateY(-50%);
   border-radius: 50%;
@@ -83,97 +75,33 @@
   .artist:is(:hover, :focus-visible) .vinyl { transform: translateY(-50%) rotate(10deg); }
   .artist:is(:hover, :focus-visible) .listen svg { transform: translate(2px,-2px); }
 }
-.journey {
-  display: grid;
-  grid-template-columns: .9fr 1.12fr 1fr;
-  padding: 0;
-  margin: 42px 0 0;
-  list-style: none;
+@media(max-width:1280px) {
+  #tecomeko { grid-template-columns: 1fr 3.4fr; margin-inline: 24px; }
+  .artist { padding-right: 24px; }
+  #artist-title { gap: 20px; font-size: 30px; }
 }
-.period {
-  display: flex;
-  align-items: center;
-  gap: .35em;
-  font-size: 13px;
-  color: #36607c;
-  font-weight: 650;
-  font-variant-numeric: tabular-nums;
+@media(max-width:1020px) {
+  #tecomeko { display: block; }
+  #artist-title { margin-bottom: 20px; }
+  .artist { padding-left: 210px; }
+  .vinyl { left: -48px; }
 }
-.period::before, .period::after { content: ""; }
-.period::before { width: 8px; height: 8px; border-radius: 50%; background: #2e618e; margin-right: 6px; }
-.period::after { height: 1px; background: #cbd5d8; flex: 1; margin: 0 14px; }
-.journey li:last-child .period::after { margin-right: 0; }
-.milestone { display: flex; align-items: center; gap: 15px; margin-top: 16px; }
-.milestone h3 { font: 650 clamp(17px, 1.4vw, 20px)/1.35 "DM Sans", Arial, sans-serif; letter-spacing: -.025em; }
-.milestone p { font-size: 15px; line-height: 1.5; margin: 3px 0 0; color: #57665f; }
-/* The portrait and institution marks share the original 2668 × 862 cover. */
-.emblem { flex: none; width: 44px; aspect-ratio: 1; background: url("assets/intro-cover.png") no-repeat; mix-blend-mode: multiply; }
-.fudan { background-size: 2425.45% auto; background-position: 34.79% 22.07%; }
-.cas { background-size: 2425.45% auto; background-position: 55.83% 22.74%; }
-.huawei { background-size: 2340.35% auto; background-position: 79.38% 22.46%; }
-@media(max-width:1100px) {
-  .artist-roles { max-width: 22ch; }
-  .introduction p span { display: inline; }
-  .introduction { flex-direction: column; align-items: flex-start; gap: 16px; }
-  .stage-shot { flex: none; width: 124px; }
-  .introduction h1 { margin-bottom: 8px; }
-  .milestone { align-items: flex-start; gap: 10px; margin-right: 10px; }
-  .emblem { width: 36px; }
-}
-@media(max-width:850px) {
-  .masthead, main { width: min(100% - 48px, 720px); }
-  .product-work { padding-inline: 0; }
-  .profile-grid { grid-template-columns: 1fr; }
-  .introduction { flex-direction: row; align-items: center; gap: 24px; }
-  .stage-shot { width: 25%; }
-  .introduction p { max-width: 42ch; }
-  .artist-roles { max-width: none; }
-  .artist { padding: 28px; }
-  .artist-name { font-size: 46px; }
-  .vinyl { width: 49%; right: -8%; }
-  .journey { grid-template-columns: 1fr; gap: 24px; margin-top: 32px; }
-  .journey li { position: relative; padding-left: 24px; }
-  .journey li:not(:last-child)::after { content: ""; position: absolute; top: 18px; left: 4px; bottom: -27px; width: 1px; background: #cbd5d8; }
-  .period::before { position: absolute; top: 7px; left: .5px; }
-  .period::after { display: none; }
-  .milestone { align-items: center; margin: 6px 0 0; gap: 14px; }
-  .milestone h3 { font-size: 18px; }
-  .emblem { width: 40px; }
-}
-@media(max-width:600px) {
-  .masthead, main { width: calc(100% - 36px); }
-  .masthead { height: 66px; padding-inline: 0; }
-  .masthead .wordmark { font-size: 22px; }
-  .masthead nav { gap: 14px; }
-  .masthead nav .nav-contact { display: inline; }
-  #about { padding: 26px 0 8px; }
-  #about .meco-heading { padding: 0; margin-bottom: 22px; }
-  #about-title { font-size: 27px; }
-  .introduction { gap: 16px; }
-  .stage-shot { width: 29%; }
-  .introduction h1 { font-size: clamp(25px, 6.9vw, 34px); }
-  .introduction p { font-size: 14px; line-height: 1.5; }
-  .profile-grid { gap: 24px; }
-  .artist { padding: 22px; }
+@media(max-width:760px) {
+  #tecomeko { margin: 24px 12px; }
+  #artist-title { font-size: 27px; gap: 18px; margin-left: 10px; }
+  .artist { flex-direction: column; align-items: flex-start; padding: 22px; gap: 18px; }
   .artist-name { font-size: 36px; margin-top: 12px; }
-  .artist-roles { max-width: 22ch; font-size: 13px; }
+  .artist-roles { font-size: 13px; }
+  .artist-roles span { display: block; }
+  .artist-roles span::before { content: none; }
   .platform { font-size: 12px; }
-  .listen { margin-top: 18px; font-size: 13px; gap: 10px; padding: 10px 15px; }
-  .vinyl { width: 56%; right: -14%; }
-  .journey { margin-top: 26px; gap: 20px; }
-  .journey li:not(:last-child)::after { bottom: -23px; }
-  .milestone h3 { font-size: 16px; }
-  .milestone p { font-size: 13px; }
-  .period { font-size: 12px; }
-  #meco, .product-work .meco-heading, #meco .meco-heading { padding-inline: 0; }
+  .listen { font-size: 13px; gap: 10px; padding: 10px 15px; }
+  .vinyl { width: min(56%, 300px); left: auto; right: max(-14%, -68px); }
 }
 @media(max-width:370px) {
-  .masthead nav .nav-contact {display: none;}
   .artist { padding-inline: 16px; }
   .vinyl { width: 49%; right: -12%; }
   .artist-name { font-size: 32px; }
   .artist-roles { font-size: 12px; }
   .listen { padding-inline: 12px; font-size: 12px; }
-  .milestone { gap: 10px; }
-  .emblem { width: 32px; }
 }
