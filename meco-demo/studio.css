@@ -333,5 +333,3 @@ html:has(.meco-studio) {scroll-padding-bottom:146px}
   .meco-studio {padding-bottom:0}
   .meco-studio .studio-transport {position:static;width:100%;margin-top:12px}
 }
-
-.meco-studio .demo-notice{font:500 12px/1.45 system-ui;color:#4c675a;margin:0 0 10px;padding-left:2px}
